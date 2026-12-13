@@ -833,8 +833,5 @@ The application implements a multi-layer error-handling architecture:
 
 ---
 
-## Author
 
-* **Developer**: Pravallika
-* **Project**: VCUBE Hack Quest 1.0
-* **Repository**: [Inventory-Pravallika](https://github.com/your-username/Inventory-Pravallika)
+
